@@ -32,6 +32,22 @@
 | Skeleton Merchant  | 骸骨の商人         |
 | Old Man            | 老人               |
 
+### タウンペット
+
+| 英文 | 和文 |
+| --- | --- |
+| Nerdy Slime  | ナードなスライム        |
+| Cool Slime   | クールなスライム       |
+| Elder Slime  | 長老スライム           |
+| Clumsy Slime | 不器用なスライム       |
+| Diva Slime   | 歌姫スライム           |
+| Surly Slime  | ぶっきらぼうなスライム  |
+| Mystic Slime | 魔法使いスライム        |
+| Squire Slime | 騎士見習いスライム      |
+| Cat          | ネコ                  |
+| Dog          | イヌ                  |
+| Bunny        | ウサギ                |
+
 ### ボス
 
 | 英文             | 和文             |
@@ -72,6 +88,18 @@
 | Ogre            | オーガ           |
 | Dark Mage       | ダークメイジ     |
 | Betsy           | ベッツィ         |
+
+### 町に加わる前のNPC
+
+| 英文 | 和文 |
+| --- | --- |
+| Bound Goblin | とらわれのゴブリン |
+| Bound Mechanic | とらわれのメカニック |
+| Bound Wizard | とらわれの魔法使い |
+| Sleeping Angler | 寝ている釣り人 |
+| Tortured Soul | 苛まれた霊 |
+| Unconscious Man | 気絶した男 |
+| Webbed Stylist | クモの巣まみれのスタイリスト |
 
 ### タウンNPC ムード
 
