@@ -88,6 +88,10 @@
 | Ogre            | オーガ           |
 | Dark Mage       | ダークメイジ     |
 | Betsy           | ベッツィ         |
+| Nebula Pillar   | ネビュラピラー     |
+| Solar Pillar    | ソーラーピラー     |
+| Stardust Pillar | スターダストピラー |
+| Vortex Pillar   | ボルテックスピラー |
 
 ### 町に加わる前のNPC
 
